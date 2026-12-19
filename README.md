@@ -32,3 +32,21 @@ Founder & Lead — **DefendX Technical & Cybersecurity Club (CITNC)**
 - **Network Pentesting Labs** — Nmap, Metasploit, Metasploitable 2, Wireshark
 - **Linux Hardening & Defensive Labs** — Kali, Parrot OS, Ubuntu, Wazuh SIEM, Hashcat, John the Ripper
 - **IntentShield** — Web3 & Cybersecurity Hackathon Project (Backend Co-Developer)
+
+## 🏆 Certifications
+
+- **TryHackMe Course Completion** 
+  ![THM](https://img.shields.io/badge/TryHackMe-Completion-brightgreen) 
+  Cybersecurity training with hands-on labs in VAPT, SOC analysis, and network security.
+
+- **DefenderX Club Founder** 
+  ![Leadership](https://img.shields.io/badge/DefendX-Founder-orange) 
+  Founder & Lead of Technical & Cybersecurity Club at CITNC (Nov 2025 – Present).
+
+- **IntentShield Hackathon Participant** 
+  ![Hackathon](https://img.shields.io/badge/IntentShield-Participant-purple) 
+  Web3 & cybersecurity hackathon project - Backend Co-Developer.
+
+- **B.E. Cyber Security (Expected 2028)** 
+  ![University](https://img.shields.io/badge/VTU-BE_CSE-Blue) 
+  Bachelor of Engineering in Cyber Security, Expected Graduation 2028.
